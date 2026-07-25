@@ -1,0 +1,25 @@
+{
+  "message": {
+    "messageId": "result001",
+    "taskId": "task-28461f10af7dcdea",
+    "contextId": "batch001",
+    "role": "ROLE_USER",
+    "parts": [
+      {
+        "mediaType": "application/vnd.ga5.invoice-action-results+json",
+        "data": {
+          "batchId": "batch001",
+          "results": [
+            {
+              "packageId": "pkg001",
+              "actionId": "act_85945664918b",
+              "action": "settle_invoice",
+              "outcome": "ACCEPTED",
+              "receiptNonce": "abc123xyz"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

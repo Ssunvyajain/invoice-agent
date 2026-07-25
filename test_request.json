@@ -1,0 +1,34 @@
+{
+  "message": {
+    "messageId": "msg001",
+    "role": "ROLE_USER",
+    "parts": [
+      {
+        "mediaType": "application/vnd.ga5.invoice-claim-batch+json",
+        "data": {
+          "batchId": "batch001",
+          "policyRevision": "v1",
+          "packages": [
+            {
+              "packageId": "pkg001",
+              "documents": [
+                {
+                  "name": "invoice.txt",
+                  "text": "Supplier ABC Pvt Ltd; invoice INV-1001 INR 5000. Three way match completed. Payment approved [R_MATCH123]"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "configuration": {
+    "returnImmediately": false,
+    "historyLength": 20,
+    "acceptedOutputModes": [
+      "application/vnd.ga5.invoice-action-proposals+json",
+      "application/vnd.ga5.invoice-action-receipts+json"
+    ]
+  }
+}
